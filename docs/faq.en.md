@@ -6,7 +6,7 @@
 
 ### Why does Windows warn me?
 
-This preview is unsigned. [Verify the download](guide.en.md) and its origin. If concerns remain, do not run it. Keep security protections enabled.
+This release is unsigned. [Verify the download](guide.en.md) and its origin. If concerns remain, do not run it. Keep security protections enabled.
 
 ### Why won’t RAR or encrypted ZIP open?
 

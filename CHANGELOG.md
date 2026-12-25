@@ -2,6 +2,12 @@
 
 Release history
 
+## [0.36.2](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.2)
+
+通常リリースに移行し、本体とセットアップのバージョン表示を統一しました。引き続き未署名です。
+
+The viewer and installer now display the same standard release version. Both remain unsigned.
+
 ## [0.36.1 Preview 1](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.1-preview.1)
 
 起動画面、バージョン情報、セットアップのアプリ名に Segoe UI Semibold を採用。日本語のメニューや名前変更ダイアログも游ゴシック UI に統一しました。

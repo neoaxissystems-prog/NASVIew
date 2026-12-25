@@ -8,7 +8,7 @@ using System.Diagnostics;
 using System.Threading;
 [assembly:AssemblyTitle("NASVIew Setup")]
 [assembly:AssemblyProduct("NASVIew")]
-[assembly:AssemblyVersion("0.36.1.0")]
+[assembly:AssemblyVersion("0.36.2.0")]
 
 sealed class Setup:Form {
  static string T(string ja,string en){return Lang.T(ja,en);}
@@ -83,7 +83,7 @@ sealed class Setup:Form {
   top.Controls.Add(new Panel{Bounds=new Rectangle(0,97,604,3),BackColor=Accent});
   var icon=new PictureBox{Bounds=new Rectangle(27,25,48,48),Image=HeaderIcon(),SizeMode=PictureBoxSizeMode.Zoom};top.Controls.Add(icon);
   heading=TextAt(top,"NASVIew",93,13,480,43,21,true,Color.White);
-  sub=TextAt(top,"v"+Deployment.Release+"   /   Preview    ·    Windows x64    ·    Neo Axis Systems",95,55,485,27,10,false,Color.FromArgb(213,192,255));
+  sub=TextAt(top,"v"+Deployment.Release+"    ·    Windows x64    ·    Neo Axis Systems",95,55,485,27,10,false,Color.FromArgb(213,192,255));
   body=new Panel{Bounds=new Rectangle(0,100,604,330),BackColor=Color.White};Controls.Add(body);
   string prior=app.Installed;
   TextAt(body,uninstall?T("アンインストール","Uninstall NASVIew"):installed?T("更新・修復","Update or repair")+(prior==null?"":"     "+prior+"  →  "+Deployment.Release):T("このユーザーにインストール","Install for your account"),27,12,552,38,14,true,Ink);

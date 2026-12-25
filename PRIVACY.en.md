@@ -4,7 +4,7 @@
 
 The product name is now NASVIew. Upgrades reuse the existing installation directory. Settings, history and Favorites remain in %LOCALAPPDATA%\NagiView for compatibility. Portable mode still recognizes NagiViewData and the earlier NagiView.portable marker.
 
-Applies to NASVIew 0.36.1 Preview for Windows.
+Applies to NASVIew 0.36.2 for Windows.
 
 ## Images and network activity
 
@@ -63,7 +63,7 @@ Library pins are stored in shelf.txt. Passwords are kept out of settings and com
 Ratings and image paths are stored locally in ratings.txt. Private ratings and tabs are session-only. Batch outputs are saved in the selected folder and remain after clearing app data.
 
 
-0.35 Preview saves periodic local checkpoints for folder and archive positions while position memory is enabled. This is disabled in private mode.
+0.35 saves periodic local checkpoints for folder and archive positions while position memory is enabled. This is disabled in private mode.
 
 
-0.36 Preview computes similarity and duplicate groups in memory and does not save a search index. History and shelf previews are read on demand. PDF bytes are transferred locally over anonymous pipes to the viewer’s PDF reader. The existing history and position preferences also apply to PDF files.
+0.36 computes similarity and duplicate groups in memory and does not save a search index. History and shelf previews are read on demand. PDF bytes are transferred locally over anonymous pipes to the viewer’s PDF reader. The existing history and position preferences also apply to PDF files.
