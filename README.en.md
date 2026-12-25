@@ -62,6 +62,12 @@ Choose **Open → Continuous reading…** and scroll down with the mouse wheel. 
 | Archives | Standard ZIP and CBZ work out of the box. RAR, CBR, 7Z and encrypted ZIP require a separate [7-Zip x64](https://www.7-zip.org/) installation |
 | PDF | Page navigation, grid and zoom. No text search, editing or password entry |
 
+## Support NASVIew
+
+If you enjoy NASVIew, you can [support development on GitHub Sponsors](https://github.com/sponsors/neoaxissystems-prog) with a one-time or monthly contribution.
+
+Sponsorship is entirely optional. All features are free for everyone, with no sponsor-only perks.
+
 ## Privacy and license
 
 Image searches and viewing run locally. No ads, automatic updates or update checks. See [privacy and local storage](PRIVACY.en.md).
