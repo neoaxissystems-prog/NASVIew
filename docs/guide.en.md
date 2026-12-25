@@ -6,11 +6,11 @@
 
 ## 1. Download and verify
 
-Choose x64.zip or portable.zip on the [release page](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1). Open PowerShell in the download folder and run the matching line.
+Choose x64.zip or portable.zip on the [release page](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.1-preview.1). Open PowerShell in the download folder and run the matching line.
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.0-oss.1-x64.zip
-Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.0-oss.1-portable.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.1-preview.1-x64.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.1-preview.1-portable.zip
 ~~~
 
 Compare all 64 hash characters with the matching filename on the release page. Stop on a mismatch or threat detection. A matching digest does not establish publisher identity or safety.

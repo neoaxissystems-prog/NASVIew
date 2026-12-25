@@ -14,7 +14,7 @@ using System.Windows.Media.Imaging;
 using Microsoft.Win32;
 [assembly:System.Reflection.AssemblyTitle("NASVIew")]
 [assembly:System.Reflection.AssemblyProduct("NASVIew")]
-[assembly:System.Reflection.AssemblyVersion("0.36.0.0")]
+[assembly:System.Reflection.AssemblyVersion("0.36.1.0")]
 
 public partial class Viewer:Window {
  [STAThread] public static void Main(string[] args){

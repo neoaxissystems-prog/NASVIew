@@ -6,11 +6,11 @@
 
 ## 1. ダウンロードして確認する
 
-[配布ページ](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1)で x64.zip または portable.zip を選びます。ZIP のあるフォルダーで PowerShell を開き、次のうち該当する行を実行します。
+[配布ページ](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.1-preview.1)で x64.zip または portable.zip を選びます。ZIP のあるフォルダーで PowerShell を開き、次のうち該当する行を実行します。
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.0-oss.1-x64.zip
-Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.0-oss.1-portable.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.1-preview.1-x64.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.1-preview.1-portable.zip
 ~~~
 
 Hash の64桁を配布ページの同じファイル名の値と照合します。不一致や脅威検出時は実行しないでください。一致しても発行元や安全性を保証するものではありません。

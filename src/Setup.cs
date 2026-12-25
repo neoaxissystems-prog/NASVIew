@@ -8,7 +8,7 @@ using System.Diagnostics;
 using System.Threading;
 [assembly:AssemblyTitle("NASVIew Setup")]
 [assembly:AssemblyProduct("NASVIew")]
-[assembly:AssemblyVersion("0.36.0.0")]
+[assembly:AssemblyVersion("0.36.1.0")]
 
 sealed class Setup:Form {
  static string T(string ja,string en){return Lang.T(ja,en);}

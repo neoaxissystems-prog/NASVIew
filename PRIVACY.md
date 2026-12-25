@@ -4,7 +4,7 @@
 
 製品名を NASVIew に統一しました。旧版の更新時は既存のインストール先を使用します。設定・履歴・お気に入りの保存先は互換性のため %LOCALAPPDATA%\NagiView のままです。ポータブル版は従来の NagiViewData と NagiView.portable も認識します。
 
-対象は Windows 用 NASVIew 0.36.0 Preview です。
+対象は Windows 用 NASVIew 0.36.1 Preview です。
 
 ## 画像と通信
 

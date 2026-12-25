@@ -2,7 +2,7 @@
 using System.Reflection;
 [assembly:AssemblyCompany("Neo Axis Systems")]
 [assembly:AssemblyCopyright("© 2026 Neo Axis Systems")]
-[assembly:AssemblyInformationalVersion("0.36.0-oss.1")]
+[assembly:AssemblyInformationalVersion("0.36.1-preview.1")]
 [assembly:System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
 
 internal static class Terms {

@@ -2,6 +2,12 @@
 
 Release history
 
+## [0.36.1 Preview 1](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.1-preview.1)
+
+起動画面、バージョン情報、セットアップのアプリ名に Segoe UI Semibold を採用。日本語のメニューや名前変更ダイアログも游ゴシック UI に統一しました。
+
+The start screen, About dialog and installer now use Segoe UI Semibold for the product name. Japanese menus and rename dialogs use Yu Gothic UI.
+
 ## [0.36.0-oss.1 Preview](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1)
 
 ### 日本語
