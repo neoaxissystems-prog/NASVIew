@@ -41,6 +41,12 @@ Hold the left mouse button to view at 100%. Release to restore the previous zoom
 - **Read comics.** Use two-page spreads, right-to-left navigation or continuous reading. Choose how deeply to scan folders and whether to include archives.
 - **Save for later.** Press F to mark a favorite, organize favorites into groups and press F5 for a slideshow.
 
+### Two-page view and reading direction
+
+Press **D** for a two-page spread. **→** advances two images. **Ctrl+D** swaps the reading direction while **←** still goes back. Press **D** again for a single page.
+
+<p align="center"><a href="docs/spread-en.gif"><img src="docs/spread-en.gif" width="640" alt="Two-page view and reading direction"></a></p>
+
 ## Supported formats
 
 | Type | Support |

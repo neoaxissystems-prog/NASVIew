@@ -35,6 +35,8 @@ Move the pointer to the bottom edge and select a thumbnail. Press Tab for the gr
 
 Drop the file into the window. D toggles spreads and Ctrl+D switches reading direction. In right-to-left mode the left edge advances. Rotation and deletion in a spread target the first image in reading order. PDF pages render at up to 2,400 pixels on the long edge.
 
+<p align="center"><a href="spread-en.gif"><img src="spread-en.gif" width="640" alt="Two-page view and reading direction"></a></p>
+
 ## 5. Update or uninstall
 
 Close the viewer and run the new installer to update. Setup also offers uninstall. Settings and history remain on disk. See [storage and removal](../PRIVACY.en.md) before uninstalling if you want to clear them.
