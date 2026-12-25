@@ -19,15 +19,21 @@ Windows x64 · .NET Framework 4.8 · 日本語・英語
 | [通常版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-x64.zip) | NASVIew-Setup.exe を実行。更新時は先に本体を終了します。 |
 | [ポータブル版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-portable.zip) | 書き込み可能な場所で NASVIew.portable を残し、NASVIew.exe を実行。 |
 
-<p align="center"><a href="viewer-ja.png"><img src="viewer-ja.png" width="640" alt="NASVIewで子猫とナスの写真を表示。下部に6枚のサムネイル"></a></p>
+<p align="center"><a href="docs/browse-ja.gif"><img src="docs/browse-ja.gif" width="640" alt="下部のサムネイルで先頭を選び、6枚の写真を順番に表示"></a></p>
 
-_画面例の写真はAIで生成しました。_
+_写真はAI生成です。 [静止画で見る](viewer-ja.png)_
 
 ## 最初の1分
 
 1. 画像・書庫・PDFをウィンドウにドロップします。フォルダーを選ぶときは **Ctrl+F**。
 2. **← / →** で画像を送ります。画面の下端にポインターを移すと、上の写真のようにサムネイルが並びます。**Tab** で一覧を開けます。
 3. **0** は画面にフィット、**1** は等倍です。縮小中は見たい場所を左長押しすると、離すまで等倍になります。
+
+### 長押しで細部を確認
+
+紫の丸は左ボタンを押している位置です。等倍で確認して、離すと元の倍率に戻ります。
+
+<p align="center"><a href="docs/zoom-ja.gif"><img src="docs/zoom-ja.gif" width="640" alt="紫の丸は左ボタンを押している位置です。等倍で確認して、離すと元の倍率に戻ります。"></a></p>
 
 ## 閲覧と整理
 

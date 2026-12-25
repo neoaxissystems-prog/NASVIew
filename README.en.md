@@ -19,15 +19,21 @@ Windows x64 · .NET Framework 4.8 · English and Japanese
 | [Installer](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-x64.zip) | Close the viewer and run NASVIew-Setup.exe. |
 | [Portable](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-portable.zip) | Use a writable folder. Keep NASVIew.portable beside NASVIew.exe and run the EXE. |
 
-<p align="center"><a href="viewer-en.png"><img src="viewer-en.png" width="640" alt="NASVIew showing a kitten and an eggplant with six thumbnails along the bottom"></a></p>
+<p align="center"><a href="docs/browse-en.gif"><img src="docs/browse-en.gif" width="640" alt="Select the first thumbnail and step through six photos"></a></p>
 
-_The sample photos were generated with AI._
+_AI-generated photos · [Still screenshot](viewer-en.png)_
 
 ## Your first minute
 
 1. Drop an image, archive or PDF into the window. Press **Ctrl+F** to pick a folder.
 2. Press **← / →** to browse. Move the pointer to the bottom edge for the thumbnail strip shown above. Press **Tab** for the grid.
 3. **0** fits the image and **1** shows actual size. When zoomed out, hold the left mouse button over a detail to inspect it at actual size. Release to return.
+
+### Hold to zoom
+
+Hold the left mouse button to view at 100%. Release to restore the previous zoom.
+
+<p align="center"><a href="docs/zoom-en.gif"><img src="docs/zoom-en.gif" width="640" alt="Hold the left mouse button to view at 100%. Release to restore the previous zoom."></a></p>
 
 ## Browse and organize
 
