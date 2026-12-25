@@ -1,0 +1,53 @@
+<h1 align="center"><img src="docs/icon.png" width="42" alt=""> NASVIew</h1>
+
+<p align="center">Browse photos, comics and PDFs directly from folders and archives.</p>
+
+[![Preview](https://img.shields.io/badge/Preview-0.36.0--oss.1-7535ca)](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1) ![Windows x64](https://img.shields.io/badge/Windows-x64-2368af) [![Downloads](https://img.shields.io/github/downloads/neoaxissystems-prog/NASVIew/total)](https://github.com/neoaxissystems-prog/NASVIew/releases) [![GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-6741a5)](LICENSE)
+
+**[日本語](README.md)** · [Guide](docs/guide.en.md) · [Shortcuts](docs/shortcuts.en.md) · [FAQ](docs/faq.en.md) · [Changes](CHANGELOG.md)
+
+## Download
+
+Windows x64 · .NET Framework 4.8 · 日本語 / English
+
+> **Unsigned preview.** Windows may warn or block execution. Before extracting, compare the ZIP’s SHA-256 with the [release notes](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1). Keep Windows protections enabled.
+
+| Package | After extracting the ZIP |
+| --- | --- |
+| [Installer](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-x64.zip) | Close the viewer and run NASVIew-Setup.exe. |
+| [Portable](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-portable.zip) | Use a writable folder. Keep NASVIew.portable beside NASVIew.exe and run the EXE. |
+
+![NASVIew showing a kitten and an eggplant with six thumbnails along the bottom](viewer-en.png)
+
+_The sample photos were generated with AI._
+
+## Your first minute
+
+1. Drop an image, archive or PDF into the window. Press **Ctrl+F** to pick a folder.
+2. Press **← / →** to browse. Move the pointer to the bottom edge for the thumbnail strip shown above. Press **Tab** for the grid.
+3. **0** fits the image and **1** shows actual size. When zoomed out, hold the left mouse button over a detail to inspect it at actual size. Release to return.
+
+## Browse and organize
+
+- **Select photos.** Rate or convert multiple images from the grid. Find identical files or visually similar shots.
+- **Read comics.** Use two-page spreads, right-to-left navigation or continuous reading. Choose how deeply to scan folders and whether to include archives.
+- **Save for later.** Press F to mark a favorite, organize favorites into groups and press F5 for a slideshow.
+
+## Supported formats
+
+| Type | Support |
+|---|---|
+| Images | JPEG, PNG, BMP, GIF, TIFF, ICO and a subset of PSD |
+| Windows codec dependent | WebP, HEIC, AVIF, JXL and camera RAW. Animated AVIF support is partial |
+| Archives | Standard ZIP and CBZ work out of the box. RAR, CBR, 7Z and encrypted ZIP require a separate [7-Zip x64](https://www.7-zip.org/) installation |
+| PDF | Page navigation, grid and zoom. No text search, editing or password entry |
+
+## Privacy and license
+
+Image searches and viewing run locally. No ads, automatic updates or update checks. See [privacy and local storage](PRIVACY.en.md).
+
+This version is available under [GNU GPL v3 only](LICENSE). Earlier releases retain their own terms.
+
+[Code signing policy](SIGNING.md) · [Security](SECURITY.md) · [Build from source](docs/guide.en.md#build)
+
+© 2026 Neo Axis Systems · [neoaxis.systems@gmail.com](mailto:neoaxis.systems@gmail.com)

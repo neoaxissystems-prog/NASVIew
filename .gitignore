@@ -1,0 +1,11 @@
+*.exe
+*.dll
+*.gz
+*.zip
+*.pfx
+*.key
+.env*
+*.log
+.vs/
+bin/
+obj/

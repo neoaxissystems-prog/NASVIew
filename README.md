@@ -1,27 +1,53 @@
-﻿# NASVIew
+<h1 align="center"><img src="docs/icon.png" width="42" alt=""> NASVIew</h1>
 
-**未署名の公開候補版です。** 配布先は GitHub Releases と Vector です。実行前に配布ページの SHA-256 を照合してください。
+<p align="center">写真も、漫画も、PDFも。フォルダーや書庫からすぐに閲覧。</p>
 
-フォルダーや ZIP の中の写真を、まとめて見られる Windows 用画像ビューアーです。サブフォルダーを何階層まで探すか、ZIP も含めるかを設定できます。
+[![Preview](https://img.shields.io/badge/Preview-0.36.0--oss.1-7535ca)](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1) ![Windows x64](https://img.shields.io/badge/Windows-x64-2368af) [![Downloads](https://img.shields.io/github/downloads/neoaxissystems-prog/NASVIew/total)](https://github.com/neoaxissystems-prog/NASVIew/releases) [![GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-6741a5)](LICENSE)
 
-![NASVIew v0.36 Preview — ナスと子猫の写真と画面下部に並ぶ6枚のサムネイル](viewer-ja.png)
+**[English](README.en.md)** · [使い方](docs/guide.md) · [ショートカット](docs/shortcuts.md) · [FAQ](docs/faq.md) · [更新履歴](CHANGELOG.md)
 
-このリポジトリの Releases で目的のバージョンを選び、Assets から NASVIew で始まる ZIP を取得してください。Source code と表示されるアーカイブにはアプリ本体は含まれません。
+## ダウンロード
 
-## English
+Windows x64 · .NET Framework 4.8 · 日本語 / English
 
-Unsigned release candidate. Verify the ZIP against the SHA-256 in the release notes.
+> **未署名のプレビュー版です。** Windows が警告を表示したり起動を止めたりする場合があります。展開前に[公開ページ](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1)の SHA-256 と照合してください。保護機能は無効にしないでください。
 
-Browse folders and ZIP archives, filter images by name, and organize favorites into groups. Choose a NASVIew ZIP under Assets on the Releases page.
+| 種類 | 展開後の操作 |
+| --- | --- |
+| [通常版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-x64.zip) | NASVIew-Setup.exe を実行。更新時は先に本体を終了します。 |
+| [ポータブル版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-portable.zip) | 書き込み可能な場所で NASVIew.portable を残し、NASVIew.exe を実行。 |
 
-![NASVIew v0.36 Preview in English showing a kitten and an eggplant with six thumbnails along the bottom](viewer-en.png)
+![NASVIewで子猫とナスの写真を表示。下部に6枚のサムネイル](viewer-ja.png)
 
-Windows x64 / .NET Framework 4.8 / 日本語・English
+_画面例の写真はAIで生成しました。_
 
-個人・法人とも無料。再配布には事前の許可が必要です。ソースコードは非公開です。
+## 最初の1分
 
-Free for personal and business use. Redistribution requires prior permission. Source code is private.
+1. 画像・書庫・PDFをウィンドウにドロップします。フォルダーを選ぶときは **Ctrl+F**。
+2. **← / →** で画像を送ります。画面の下端にポインターを移すと、上の写真のようにサムネイルが並びます。**Tab** で一覧を開けます。
+3. **0** は画面にフィット、**1** は等倍です。縮小中は見たい場所を左長押しすると、離すまで等倍になります。
 
-© 2026 Neo Axis Systems · neoaxis.systems@gmail.com
+## 閲覧と整理
 
-画面内の風景は AI 生成画像です。The sample landscape was generated with AI.
+- **写真を選ぶ**　一覧で複数選択し、星評価や一括変換ができます。重複画像と似た写真も探せます。
+- **漫画を読む**　見開き、右開き、縦に続けて読む表示に対応。フォルダーの検索階層や書庫を含めるかも選べます。
+- **あとで見る**　F でお気に入りに登録。グループで整理し、F5 でスライドショーを始められます。
+
+## 対応形式
+
+| 種類 | 対応内容 |
+|---|---|
+| 画像 | JPEG、PNG、BMP、GIF、TIFF、ICO、一部のPSD |
+| Windowsのコーデックに依存 | WebP、HEIC、AVIF、JXL、カメラRAWなど。アニメーションAVIFは一部対応 |
+| 書庫 | 通常のZIP・CBZは内蔵対応。RAR・CBR・7Z・暗号化ZIPには別途 [7-Zip x64](https://www.7-zip.org/) が必要 |
+| PDF | ページ送り、一覧、拡大。本文検索・編集・パスワード入力には非対応 |
+
+## プライバシーと利用条件
+
+画像の検索と閲覧はPC内で処理します。広告・自動更新・更新確認はありません。[保存データと通信](PRIVACY.md)をご確認ください。
+
+この版は [GNU GPL v3 のみ](LICENSE) で利用・改変・再配布できます。旧版には各版の利用条件が適用されます。
+
+[Code signing policy](SIGNING.md) · [Security](SECURITY.md) · [ソースからビルド](docs/guide.md#build)
+
+© 2026 Neo Axis Systems · [neoaxis.systems@gmail.com](mailto:neoaxis.systems@gmail.com)
