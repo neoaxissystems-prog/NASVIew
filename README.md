@@ -47,6 +47,12 @@ _写真はAI生成です。 [静止画で見る](viewer-ja.png)_
 
 <p align="center"><a href="docs/spread-ja.gif"><img src="docs/spread-ja.gif" width="640" alt="見開きと右開き"></a></p>
 
+### 縦スクロールで連続表示
+
+**「開く ▾」→「縦スクロールで読む…」** を選び、ホイールで下にスクロールします。**「この位置で戻る」** を押すと、読んでいたページを通常表示で開けます。
+
+<p align="center"><a href="docs/scroll-ja.gif"><img src="docs/scroll-ja.gif" width="312" alt="縦スクロールで連続表示"></a></p>
+
 ## 対応形式
 
 | 種類 | 対応内容 |

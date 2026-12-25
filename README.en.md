@@ -47,6 +47,12 @@ Press **D** for a two-page spread. **→** advances two images. **Ctrl+D** swaps
 
 <p align="center"><a href="docs/spread-en.gif"><img src="docs/spread-en.gif" width="640" alt="Two-page view and reading direction"></a></p>
 
+### Continuous reading
+
+Choose **Open → Continuous reading…** and scroll down with the mouse wheel. Select **Return here** to open the current page in the main viewer.
+
+<p align="center"><a href="docs/scroll-en.gif"><img src="docs/scroll-en.gif" width="312" alt="Continuous reading"></a></p>
+
 ## Supported formats
 
 | Type | Support |

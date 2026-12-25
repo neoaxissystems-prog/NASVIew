@@ -37,6 +37,12 @@ Drop the file into the window. D toggles spreads and Ctrl+D switches reading dir
 
 <p align="center"><a href="spread-en.gif"><img src="spread-en.gif" width="640" alt="Two-page view and reading direction"></a></p>
 
+### Continuous reading
+
+Choose **Open → Continuous reading…** and scroll down with the mouse wheel. Select **Return here** to open the current page in the main viewer.
+
+<p align="center"><a href="scroll-en.gif"><img src="scroll-en.gif" width="312" alt="Continuous reading"></a></p>
+
 ## 5. Update or uninstall
 
 Close the viewer and run the new installer to update. Setup also offers uninstall. Settings and history remain on disk. See [storage and removal](../PRIVACY.en.md) before uninstalling if you want to clear them.
