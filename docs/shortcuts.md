@@ -1,4 +1,6 @@
-[トップ](../README.md) · [使い方](guide.md) · [ショートカット](shortcuts.md) · [FAQ](faq.md) · [更新履歴](../CHANGELOG.md) · [English](shortcuts.en.md)
+[トップ](../README.md) · [使い方](guide.md) · [ショートカット](shortcuts.md) · [FAQ](faq.md) · [更新履歴](../CHANGELOG.md)
+
+[English](shortcuts.en.md)
 
 # ショートカット
 

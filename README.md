@@ -4,11 +4,13 @@
 
 [![Preview](https://img.shields.io/badge/Preview-0.36.0--oss.1-7535ca)](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1) ![Windows x64](https://img.shields.io/badge/Windows-x64-2368af) [![Downloads](https://img.shields.io/github/downloads/neoaxissystems-prog/NASVIew/total)](https://github.com/neoaxissystems-prog/NASVIew/releases) [![GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-6741a5)](LICENSE)
 
-**[English](README.en.md)** · [使い方](docs/guide.md) · [ショートカット](docs/shortcuts.md) · [FAQ](docs/faq.md) · [更新履歴](CHANGELOG.md)
+**[English](README.en.md)**
+
+[使い方](docs/guide.md) · [ショートカット](docs/shortcuts.md) · [FAQ](docs/faq.md) · [更新履歴](CHANGELOG.md)
 
 ## ダウンロード
 
-Windows x64 · .NET Framework 4.8 · 日本語 / English
+Windows x64 · .NET Framework 4.8 · 日本語・英語
 
 > **未署名のプレビュー版です。** Windows が警告を表示したり起動を止めたりする場合があります。展開前に[公開ページ](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1)の SHA-256 と照合してください。保護機能は無効にしないでください。
 
@@ -17,7 +19,7 @@ Windows x64 · .NET Framework 4.8 · 日本語 / English
 | [通常版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-x64.zip) | NASVIew-Setup.exe を実行。更新時は先に本体を終了します。 |
 | [ポータブル版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-portable.zip) | 書き込み可能な場所で NASVIew.portable を残し、NASVIew.exe を実行。 |
 
-![NASVIewで子猫とナスの写真を表示。下部に6枚のサムネイル](viewer-ja.png)
+<p align="center"><a href="viewer-ja.png"><img src="viewer-ja.png" width="640" alt="NASVIewで子猫とナスの写真を表示。下部に6枚のサムネイル"></a></p>
 
 _画面例の写真はAIで生成しました。_
 
@@ -48,6 +50,8 @@ _画面例の写真はAIで生成しました。_
 
 この版は [GNU GPL v3 のみ](LICENSE) で利用・改変・再配布できます。旧版には各版の利用条件が適用されます。
 
-[Code signing policy](SIGNING.md) · [Security](SECURITY.md) · [ソースからビルド](docs/guide.md#build)
+[Code signing policy](SIGNING.md)
+
+[セキュリティ](SECURITY.md) · [ソースからビルド](docs/guide.md#ビルド)
 
 © 2026 Neo Axis Systems · [neoaxis.systems@gmail.com](mailto:neoaxis.systems@gmail.com)

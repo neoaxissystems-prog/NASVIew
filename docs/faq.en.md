@@ -1,4 +1,6 @@
-[Home](../README.en.md) · [Guide](guide.en.md) · [Shortcuts](shortcuts.en.md) · [FAQ](faq.en.md) · [Changes](../CHANGELOG.md) · [日本語](faq.md)
+[Home](../README.en.md) · [Guide](guide.en.md) · [Shortcuts](shortcuts.en.md) · [FAQ](faq.en.md) · [Changes](../CHANGELOG.md)
+
+[日本語](faq.md)
 
 # FAQ
 

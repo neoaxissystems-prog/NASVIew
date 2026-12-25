@@ -1,10 +1,18 @@
-# 更新履歴 / Release history
+# 更新履歴
+
+Release history
 
 ## [0.36.0-oss.1 Preview](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1)
 
+### 日本語
+
 - GPL v3 版。長押し等倍、重複・類似画像の検索、履歴と書庫のサムネイル、読み込み中の表示維持、PDF閲覧、アニメーションWebPと一部のAVIFに対応。
+- 追加書庫には外部の 7-Zip x64 を使います。
+
+### English
+
 - GPL v3 release with hold-to-zoom, duplicate and similarity search, recent and archive previews, retained images while loading, PDF viewing, animated WebP and partial animated AVIF support.
-- 追加書庫には外部の 7-Zip x64 を使います。 / Optional archive formats require a separate 7-Zip x64 installation.
+- Optional archive formats require a separate 7-Zip x64 installation.
 
 ## [0.25.0 RC2](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.25.0-rc.2)
 

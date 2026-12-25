@@ -4,11 +4,13 @@
 
 [![Preview](https://img.shields.io/badge/Preview-0.36.0--oss.1-7535ca)](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1) ![Windows x64](https://img.shields.io/badge/Windows-x64-2368af) [![Downloads](https://img.shields.io/github/downloads/neoaxissystems-prog/NASVIew/total)](https://github.com/neoaxissystems-prog/NASVIew/releases) [![GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-6741a5)](LICENSE)
 
-**[日本語](README.md)** · [Guide](docs/guide.en.md) · [Shortcuts](docs/shortcuts.en.md) · [FAQ](docs/faq.en.md) · [Changes](CHANGELOG.md)
+**[日本語](README.md)**
+
+[Guide](docs/guide.en.md) · [Shortcuts](docs/shortcuts.en.md) · [FAQ](docs/faq.en.md) · [Changes](CHANGELOG.md)
 
 ## Download
 
-Windows x64 · .NET Framework 4.8 · 日本語 / English
+Windows x64 · .NET Framework 4.8 · English and Japanese
 
 > **Unsigned preview.** Windows may warn or block execution. Before extracting, compare the ZIP’s SHA-256 with the [release notes](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.0-oss.1). Keep Windows protections enabled.
 
@@ -17,7 +19,7 @@ Windows x64 · .NET Framework 4.8 · 日本語 / English
 | [Installer](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-x64.zip) | Close the viewer and run NASVIew-Setup.exe. |
 | [Portable](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.0-oss.1/NASVIew-0.36.0-oss.1-portable.zip) | Use a writable folder. Keep NASVIew.portable beside NASVIew.exe and run the EXE. |
 
-![NASVIew showing a kitten and an eggplant with six thumbnails along the bottom](viewer-en.png)
+<p align="center"><a href="viewer-en.png"><img src="viewer-en.png" width="640" alt="NASVIew showing a kitten and an eggplant with six thumbnails along the bottom"></a></p>
 
 _The sample photos were generated with AI._
 

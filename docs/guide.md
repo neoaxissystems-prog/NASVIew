@@ -1,4 +1,6 @@
-[トップ](../README.md) · [使い方](guide.md) · [ショートカット](shortcuts.md) · [FAQ](faq.md) · [更新履歴](../CHANGELOG.md) · [English](guide.en.md)
+[トップ](../README.md) · [使い方](guide.md) · [ショートカット](shortcuts.md) · [FAQ](faq.md) · [更新履歴](../CHANGELOG.md)
+
+[English](guide.en.md)
 
 # NASVIew の使い方
 
@@ -37,7 +39,7 @@ Hash の64桁を配布ページの同じファイル名の値と照合します�
 
 更新時は本体を終了して新しいセットアップを実行します。アンインストールもセットアップから行えます。設定と履歴は残るため、消去したい場合は先に[保存場所と消去方法](../PRIVACY.md)を確認してください。
 
-## Build
+## ビルド
 
 Windows x64、.NET Framework 4.8、Windows PowerShell 5.1 を使用。ソースのルートで実行します。
 
