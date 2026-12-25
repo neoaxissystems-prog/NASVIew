@@ -108,7 +108,7 @@ public partial class Viewer {
   Func<string,string> prompt=old=>{
    var text=new TextBox{Text=old??"",MaxLength=64,Padding=new Thickness(5)};
    var pane=new StackPanel{Margin=new Thickness(18)};
-   var dialog=new Window{Owner=win,Title=Lang.T("グループ名","Group name"),Width=360,SizeToContent=SizeToContent.Height,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=pane};
+   var dialog=new Window{FontFamily=FontFamily,Owner=win,Title=Lang.T("グループ名","Group name"),Width=360,SizeToContent=SizeToContent.Height,WindowStartupLocation=WindowStartupLocation.CenterOwner,Content=pane};
    var ok=new Button{Content="OK",Height=30,IsDefault=true,Margin=new Thickness(0,10,0,0)};
    pane.Children.Add(text);pane.Children.Add(ok);ok.Click+=(s,e)=>dialog.DialogResult=true;
    dialog.Loaded+=(s,e)=>{text.Focus();text.SelectAll();};

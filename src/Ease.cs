@@ -84,7 +84,7 @@ public partial class Viewer{
   firstTile=-1;RenderTiles();
  }
  void MultiMenu(){
-  var m=new ContextMenu{PlacementTarget=multi,Placement=System.Windows.Controls.Primitives.PlacementMode.Bottom};
+  var m=new ContextMenu{FontFamily=FontFamily,PlacementTarget=multi,Placement=System.Windows.Controls.Primitives.PlacementMode.Bottom};
   Command(m,Lang.T("すべて選択","Select all"),"Ctrl+A",()=>{picks=new HashSet<int>(Enumerable.Range(0,album.files.Length));MarkTiles();});
   Command(m,Lang.T("選択を解除","Clear selection"),"",()=>{picks=null;anchor=-1;MarkTiles();});
   if(picks!=null&&picks.Count>0){

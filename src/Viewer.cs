@@ -465,7 +465,7 @@ public partial class Viewer:Window {
   DockPanel.SetDock(toolbarHost,Dock.Top);root.Children.Add(toolbarHost);
   footer.Child=status;status.FontSize=12;status.Foreground=Paint("#C0BDD7");
   DockPanel.SetDock(footer,Dock.Bottom);root.Children.Add(footer);root.Children.Add(area);
-  var openMenu=new ContextMenu{Placement=System.Windows.Controls.Primitives.PlacementMode.Bottom};
+  var openMenu=new ContextMenu{FontFamily=FontFamily,Placement=System.Windows.Controls.Primitives.PlacementMode.Bottom};
   var filesItem=new MenuItem{Header=Lang.T("画像・書庫・PDFを開く…","Open image, archive or PDF…"),InputGestureText="Ctrl+O"};
   var folderItem=new MenuItem{Header=Lang.T("フォルダーを開く…","Open folder…"),InputGestureText="Ctrl+F"};
   filesItem.Click+=(s,e)=>Choose();
@@ -491,7 +491,7 @@ public partial class Viewer:Window {
    }
   }
   welcomeFrame.BorderBrush=Paint("#463B72");welcomeFrame.BorderThickness=new Thickness(1);welcome.Width=380;
-  welcome.Children.Add(new TextBlock{Text="NASVIew",FontSize=32,FontWeight=FontWeights.SemiBold,HorizontalAlignment=HorizontalAlignment.Center});
+  welcome.Children.Add(new TextBlock{Text="NASVIew",FontFamily=new FontFamily("Segoe UI"),FontSize=32,FontWeight=FontWeights.SemiBold,HorizontalAlignment=HorizontalAlignment.Center});
   welcome.Children.Add(new TextBlock{Text=Lang.T("画像・フォルダー・書庫をここにドロップ","Drop an image, folder or archive file here"),HorizontalAlignment=HorizontalAlignment.Center,Margin=new Thickness(0,12,0,18),Foreground=Paint("#C0BDD7")});
   var open=Add(welcome,Lang.T("画像・書庫・PDFを開く    Ctrl + O","Open image, archive or PDF    Ctrl + O"),Lang.T("ファイルを選択","Choose a file"),Choose,true);open.HorizontalAlignment=HorizontalAlignment.Center;
   Add(welcome,Lang.T("フォルダーを開く    Ctrl + F","Open folder    Ctrl + F"),Lang.T("フォルダーを選択","Choose a folder"),ChooseFolder).HorizontalAlignment=HorizontalAlignment.Center;

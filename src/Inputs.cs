@@ -153,7 +153,7 @@ public partial class Viewer {
   }
   var group=Command(area.ContextMenu,shortcuts[10].Title,Hint(10),GroupDialog);
   area.ContextMenu.Opened+=(s,e)=>{group.IsEnabled=!privateMode;group.InputGestureText=Hint(10);};
-  var more=new ContextMenu{Placement=System.Windows.Controls.Primitives.PlacementMode.Bottom};
+  var more=new ContextMenu{FontFamily=FontFamily,Placement=System.Windows.Controls.Primitives.PlacementMode.Bottom};
   var launcher=Add(bar,Lang.T("移動 ▾","Go ▾"),Lang.T("検索・移動・グループ","Find, navigate and group"),()=>more.IsOpen=true);
   more.PlacementTarget=launcher;
   foreach(int n in new[]{5,6,9,3,4,7,8,10,41,42}){

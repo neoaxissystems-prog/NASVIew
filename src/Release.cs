@@ -27,7 +27,7 @@ public partial class Viewer {
   var pane=new StackPanel{Margin=new Thickness(28)};
   var win=new Window{Title=Lang.T("NASVIew について","About NASVIew"),Owner=this,Content=new ScrollViewer{Content=pane,VerticalScrollBarVisibility=ScrollBarVisibility.Auto},MaxHeight=SystemParameters.WorkArea.Height-20,Width=410,SizeToContent=SizeToContent.Height,
    ResizeMode=ResizeMode.NoResize,WindowStartupLocation=WindowStartupLocation.CenterOwner,Background=Paint("#1C2144"),Foreground=Brushes.White,FontFamily=FontFamily};
-  pane.Children.Add(new TextBlock{Text=ReleaseName,FontSize=26,FontWeight=FontWeights.SemiBold});
+  pane.Children.Add(new TextBlock{Text=ReleaseName,FontFamily=new FontFamily("Segoe UI"),FontSize=26,FontWeight=FontWeights.SemiBold});
   pane.Children.Add(new TextBlock{Text=Lang.T("公開候補版 Preview   /   Windows x64","Preview   /   Windows x64"),Foreground=Paint(Lilac),Margin=new Thickness(0,6,0,18)});
   pane.Children.Add(new TextBlock{Text=Hint(33)+"  "+shortcuts[33].Title+"    "+Hint(16)+"  "+shortcuts[16].Title+"\n"+Hint(15)+"  "+shortcuts[15].Title+"    "+Hint(14)+"  "+shortcuts[14].Title+"\n"+Hint(13)+"  "+shortcuts[13].Title+"    "+Hint(26)+"  "+shortcuts[26].Title,TextWrapping=TextWrapping.Wrap,LineHeight=25,FontSize=14});
   pane.Children.Add(new TextBlock{Text=Lang.T("自動更新・利用状況の送信機能はありません。\n" + Hint(32)+"    プライベートモード","No automatic updates or usage reporting.\n" + Hint(32)+"    Private mode"),Foreground=Paint("#C0BDD7"),TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,16,0,0)});

@@ -37,7 +37,7 @@ public partial class Viewer {
   open.Items.Add(tools);
   Command(tools,(string)compare.Header,"",CompareImages);Command(tools,(string)edit.Header,"",Crop);
   open.Opened+=(s,e)=>tools.IsEnabled=Ready;
-  var config=new ContextMenu();
+  var config=new ContextMenu{FontFamily=FontFamily};
   Command(config,Lang.T("ツールバーを編集…","Edit toolbar…"),"",()=>{
    toolbarFocus=true;try{Options();}finally{toolbarFocus=false;}
   });

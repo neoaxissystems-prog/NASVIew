@@ -101,7 +101,7 @@ public partial class Viewer {
    if(mode==0){
     var input=new TextBox{Text=IOPath.GetFileNameWithoutExtension(src),Padding=new Thickness(6)};
     var content=new StackPanel{Margin=new Thickness(18)};
-    var dialog=new Window{Title=Lang.T("名前の変更  ","Rename  ")+IOPath.GetExtension(src),Owner=this,Content=content,Width=460,SizeToContent=SizeToContent.Height,WindowStartupLocation=WindowStartupLocation.CenterOwner,ResizeMode=ResizeMode.NoResize};
+    var dialog=new Window{FontFamily=FontFamily,Title=Lang.T("名前の変更  ","Rename  ")+IOPath.GetExtension(src),Owner=this,Content=content,Width=460,SizeToContent=SizeToContent.Height,WindowStartupLocation=WindowStartupLocation.CenterOwner,ResizeMode=ResizeMode.NoResize};
     var ok=new Button{IsDefault=true,Content=Lang.T("変更","Rename"),Height=32,Margin=new Thickness(0,12,0,0)};
     content.Children.Add(input);content.Children.Add(ok);
     ok.Click+=(s,e)=>dialog.DialogResult=true;dialog.Loaded+=(s,e)=>{input.Focus();input.SelectAll();};

@@ -21,7 +21,7 @@ sealed class Setup:Form {
  readonly Label heading,sub;
  bool finished;
  Label TextAt(Control host,string text,int x,int y,int w,int h,float size,bool bold,Color color){
-  var l=new Label{Text=text,AutoSize=false,Font=new Font(Font.FontFamily,size,bold?FontStyle.Bold:FontStyle.Regular),ForeColor=color,Location=new Point(x,y),Size=new Size(w,h),UseMnemonic=false,TextAlign=ContentAlignment.MiddleLeft};
+  var l=new Label{Text=text,AutoSize=false,Font=(text=="NASVIew"?new Font("Segoe UI Semibold",size,FontStyle.Regular):new Font(Font.FontFamily,size,bold?FontStyle.Bold:FontStyle.Regular)),ForeColor=color,Location=new Point(x,y),Size=new Size(w,h),UseMnemonic=false,TextAlign=ContentAlignment.MiddleLeft};
   host.Controls.Add(l);return l;
  }
  Button ActionButton(string text,int x,int width,bool primary){
@@ -73,7 +73,7 @@ sealed class Setup:Form {
  internal Setup(Deployment deployment,bool uninstall){
   app=deployment;installed=app.Present;uninstallOnly=uninstall;
   SuspendLayout();
-  Font=new Font("Yu Gothic UI",10);AutoScaleDimensions=new SizeF(96,96);AutoScaleMode=AutoScaleMode.Dpi;
+  Font=new Font(Lang.English?"Segoe UI":"Yu Gothic UI",10);AutoScaleDimensions=new SizeF(96,96);AutoScaleMode=AutoScaleMode.Dpi;
   Text="NASVIew "+Deployment.Release+"  "+T("セットアップ","Setup");
   Icon=Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location);
   ClientSize=new Size(604,516);FormBorderStyle=FormBorderStyle.FixedDialog;

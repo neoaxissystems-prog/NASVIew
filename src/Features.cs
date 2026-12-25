@@ -351,7 +351,7 @@ public partial class Viewer {
  void SetupControls(){
   RefreshHints();
   Add(bar,Lang.T("設定","Settings"),Lang.T("設定  Ctrl + ,","Settings  Ctrl + ,"),Options);
-  var menu=new ContextMenu();
+  var menu=new ContextMenu{FontFamily=FontFamily};
   Action<string,Action> item=(label,action)=>{
    var m=new MenuItem{Header=label};m.Click+=(s,e)=>action();menu.Items.Add(m);
   };
