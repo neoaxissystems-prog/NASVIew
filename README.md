@@ -14,7 +14,7 @@ Unsigned release candidate. Verify the ZIP against the SHA-256 in the release no
 
 Browse folders and ZIP archives, filter images by name, and organize favorites into groups. Choose a NASVIew ZIP under Assets on the Releases page.
 
-![NASVIew in English](viewer-en.png)
+![NASVIew v0.36 Preview in English showing a kitten and an eggplant with six thumbnails along the bottom](viewer-en.png)
 
 Windows x64 / .NET Framework 4.8 / 日本語・English
 
