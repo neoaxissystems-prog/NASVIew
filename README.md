@@ -4,7 +4,7 @@
 
 フォルダーや ZIP の中の写真を、まとめて見られる Windows 用画像ビューアーです。サブフォルダーを何階層まで探すか、ZIP も含めるかを設定できます。
 
-![NASVIew の画面例](viewer-ja.png)
+![NASVIew v0.36 Preview — ナスと子猫の写真と画面下部に並ぶ6枚のサムネイル](viewer-ja.png)
 
 このリポジトリの Releases で目的のバージョンを選び、Assets から NASVIew で始まる ZIP を取得してください。Source code と表示されるアーカイブにはアプリ本体は含まれません。
 
