@@ -1,7 +1,5 @@
 <h1 align="center"><img src="docs/icon.png" width="42" alt=""> NASVIew</h1>
 
-<p align="center">Browse photos, comics and PDFs directly from folders and archives.</p>
-
 [**0.37.0 Open Beta 1**](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1) ![Windows x64](https://img.shields.io/badge/Windows-x64-2368af) [![Downloads](https://img.shields.io/github/downloads/neoaxissystems-prog/NASVIew/total)](https://github.com/neoaxissystems-prog/NASVIew/releases) [![GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-6741a5)](LICENSE)
 
 **[日本語](README.md)**
