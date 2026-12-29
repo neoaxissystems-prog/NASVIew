@@ -2,7 +2,13 @@
 
 Release history
 
-## 0.37.0 Open Beta 1 (unreleased)
+## [0.37.0 Open Beta 1 · Icon refresh](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1.icon.1)
+
+本体とインストーラーのアイコンを変更し、小さいサイズでも山と太陽を見分けやすくしました。機能と設定に変更はありません。
+
+Updated the viewer and installer icons with simplified artwork at small sizes. Features and settings are unchanged.
+
+## [0.37.0 Open Beta 1](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1)
 
 F1 に診断情報と報告窓口を追加。通常モードで直近の異常終了コードをローカルに保持。セットアップの回帰試験を追加。
 
