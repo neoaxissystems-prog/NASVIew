@@ -108,20 +108,48 @@ sealed class Deployment {
   var a=AssemblyName.GetAssemblyName(file);
   if(a.Name!="NASVIew"||a.Version!=Build)throw new InvalidDataException(Lang.T("同梱ファイルの版が一致しません。","Embedded viewer version mismatch."));
  }
+ // IShellLinkW keeps paths in Unicode even on non-Japanese Windows.
+ [ComImport,Guid("000214F9-0000-0000-C000-000000000046"),InterfaceType(ComInterfaceType.InterfaceIsIUnknown)]
+ interface IShellLinkW {
+  void GetPath([Out,MarshalAs(UnmanagedType.LPWStr)] System.Text.StringBuilder path,int count,IntPtr data,uint flags);
+  void GetIDList(out IntPtr id);
+  void SetIDList(IntPtr id);
+  void GetDescription([Out,MarshalAs(UnmanagedType.LPWStr)] System.Text.StringBuilder value,int count);
+  void SetDescription([MarshalAs(UnmanagedType.LPWStr)] string value);
+  void GetWorkingDirectory([Out,MarshalAs(UnmanagedType.LPWStr)] System.Text.StringBuilder value,int count);
+  void SetWorkingDirectory([MarshalAs(UnmanagedType.LPWStr)] string value);
+  void GetArguments([Out,MarshalAs(UnmanagedType.LPWStr)] System.Text.StringBuilder value,int count);
+  void SetArguments([MarshalAs(UnmanagedType.LPWStr)] string value);
+  void GetHotkey(out short key);
+  void SetHotkey(short key);
+  void GetShowCmd(out int command);
+  void SetShowCmd(int command);
+  void GetIconLocation([Out,MarshalAs(UnmanagedType.LPWStr)] System.Text.StringBuilder path,int count,out int index);
+  void SetIconLocation([MarshalAs(UnmanagedType.LPWStr)] string path,int index);
+  void SetRelativePath([MarshalAs(UnmanagedType.LPWStr)] string path,uint reserved);
+  void Resolve(IntPtr owner,uint flags);
+  void SetPath([MarshalAs(UnmanagedType.LPWStr)] string path);
+ }
  static bool Shortcut(string path,string target,bool create){
-  dynamic shell=null,link=null;
+  object shell=Activator.CreateInstance(Type.GetTypeFromCLSID(new Guid("00021401-0000-0000-C000-000000000046")));
   try{
-   shell=Activator.CreateInstance(Type.GetTypeFromProgID("WScript.Shell"));
-   link=shell.CreateShortcut(path);
+   var link=(IShellLinkW)shell;
+   var file=(System.Runtime.InteropServices.ComTypes.IPersistFile)shell;
    if(create){
-    link.TargetPath=target;link.WorkingDirectory=Path.GetDirectoryName(target);
-    link.Description="NASVIew";link.Save();return File.Exists(path);
+    link.SetPath(target);
+    link.SetWorkingDirectory(Path.GetDirectoryName(target));
+    link.SetDescription("NASVIew");
+    file.Save(path,true);
+    return File.Exists(path);
    }
-   return Same((string)link.TargetPath,target)&&string.IsNullOrEmpty((string)link.Arguments);
-  }finally{
-   if(link!=null)Marshal.FinalReleaseComObject(link);
-   if(shell!=null)Marshal.FinalReleaseComObject(shell);
-  }
+   file.Load(path,0);
+   var value=new System.Text.StringBuilder(32768);
+   link.GetPath(value,value.Capacity,IntPtr.Zero,4); // SLGP_RAWPATH
+   if(!Same(value.ToString(),target))return false;
+   value.Length=0;
+   link.GetArguments(value,value.Capacity);
+   return value.Length==0;
+  }finally{Marshal.FinalReleaseComObject(shell);}
  }
  void Link(Changes tx,string path,bool want,bool managed){
   if(!want&&!managed)return;
