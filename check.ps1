@@ -14,6 +14,8 @@ foreach($name in 'NASVIew','NASVIew-Setup'){
 $hash=[Security.Cryptography.SHA256]::Create()
 if([BitConverter]::ToString($hash.ComputeHash($viewer)) -ne [BitConverter]::ToString($hash.ComputeHash($a.GetManifestResourceStream('Viewer')))){throw 'Incorrect installer payload'}
 Write-Output 'GPL resources and installer payload OK'
+& .\tests\Test-Release.ps1
 & .\tests\Test-Speed.ps1
 & .\tests\Test-Viewer.ps1
+& .\tests\Test-Setup.ps1
 } finally {Pop-Location}

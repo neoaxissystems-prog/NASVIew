@@ -62,6 +62,10 @@ _写真はAI生成です。 [静止画で見る](viewer-ja.png)_
 | 書庫 | 通常のZIP・CBZは内蔵対応。RAR・CBR・7Z・暗号化ZIPには別途 [7-Zip x64](https://www.7-zip.org/) が必要 |
 | PDF | ページ送り、一覧、拡大。本文検索・編集・パスワード入力には非対応 |
 
+## 動作確認とフィードバック
+
+[確認手順と既知の制限](docs/beta.md)をまとめています。[不具合の報告・改善の提案](https://github.com/neoaxissystems-prog/NASVIew/issues/new/choose)をお寄せください。脆弱性は[非公開の窓口](SECURITY.md)へお願いします。
+
 ## NASVIewを応援する
 
 NASVIewを気に入っていただけたら、[GitHub Sponsorsで開発を応援](https://github.com/sponsors/neoaxissystems-prog)していただけるとうれしいです。単発でも月額でもご支援いただけます。

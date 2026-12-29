@@ -9,7 +9,7 @@ using System.Windows.Media;
 using IOPath=System.IO.Path;
 
 public partial class Viewer {
- bool privateMode,erased;
+ volatile bool privateMode,erased;
  TextBlock privacyBadge;
  int privacyEpoch;
  void TogglePrivate(){DropTabs();scores=null;checkedRatings=false;
@@ -56,7 +56,7 @@ public partial class Viewer {
   string pos=Local("positions"),updates=Local("updates");
   NoLink(pos);NoLink(updates);
   var targets=new System.Collections.Generic.List<string>();
-  foreach(string name in new[]{"ratings.txt","settings.txt","settings.txt.bak","shelf.txt","groups.txt","recent.txt","order.txt","favorites.txt","window.txt","last-check.txt"})targets.Add(Local(name));
+  foreach(string name in new[]{"ratings.txt","settings.txt","settings.txt.bak","shelf.txt","groups.txt","recent.txt","order.txt","favorites.txt","window.txt","last-check.txt",FailureFile})targets.Add(Local(name));
   if(Directory.Exists(pos))foreach(var file in Directory.EnumerateFiles(pos))
    if(Regex.IsMatch(IOPath.GetFileName(file),@"\A(?:(?:(?:[0-9A-F]{2}-){31}[0-9A-F]{2}|[0-9A-F]{64})\.txt(?:\.[0-9a-f]{32}\.tmp)?|NASVIew-[a-f0-9]{32}\.tmp)\z"))targets.Add(file);
   if(Directory.Exists(updates))foreach(var file in Directory.EnumerateFiles(updates))

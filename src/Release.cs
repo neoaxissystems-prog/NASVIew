@@ -32,6 +32,9 @@ public partial class Viewer {
   pane.Children.Add(new TextBlock{Text=Hint(33)+"  "+shortcuts[33].Title+"    "+Hint(16)+"  "+shortcuts[16].Title+"\n"+Hint(15)+"  "+shortcuts[15].Title+"    "+Hint(14)+"  "+shortcuts[14].Title+"\n"+Hint(13)+"  "+shortcuts[13].Title+"    "+Hint(26)+"  "+shortcuts[26].Title,TextWrapping=TextWrapping.Wrap,LineHeight=25,FontSize=14});
   pane.Children.Add(new TextBlock{Text=Lang.T("自動更新・利用状況の送信機能はありません。\n" + Hint(32)+"    プライベートモード","No automatic updates or usage reporting.\n" + Hint(32)+"    Private mode"),Foreground=Paint("#C0BDD7"),TextWrapping=TextWrapping.Wrap,Margin=new Thickness(0,16,0,0)});
   pane.Children.Add(new TextBlock{Text="© 2026 Neo Axis Systems",Foreground=Paint(Lilac),Margin=new Thickness(0,12,0,4)});
+  var feedback=new Button{Content=Lang.T("不具合報告・診断情報","Report a bug / Diagnostics"),Height=32,Margin=new Thickness(0,12,0,0)};
+  feedback.Click+=(s,e)=>ShowFeedback(win);
+  pane.Children.Add(feedback);
   var terms=new Button{Content=Lang.T("利用規約・使用許諾","Terms and license"),Height=32,Margin=new Thickness(0,12,0,0)};
   terms.Click+=(s,e)=>{
    var view=new TextBox{Text=Terms.Read(Lang.English),IsReadOnly=true,TextWrapping=TextWrapping.Wrap,VerticalScrollBarVisibility=ScrollBarVisibility.Auto,Padding=new Thickness(16),Background=Brushes.White,Foreground=Brushes.Black};

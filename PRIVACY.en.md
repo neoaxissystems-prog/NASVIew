@@ -4,7 +4,7 @@
 
 The product name is now NASVIew. Upgrades reuse the existing installation directory. Settings, history and Favorites remain in %LOCALAPPDATA%\NagiView for compatibility. Portable mode still recognizes NagiViewData and the earlier NagiView.portable marker.
 
-Applies to NASVIew 0.36.2 for Windows.
+Applies to NASVIew 0.37.0 for Windows.
 
 ## Images and network activity
 
@@ -67,3 +67,7 @@ Ratings and image paths are stored locally in ratings.txt. Private ratings and t
 
 
 0.36 computes similarity and duplicate groups in memory and does not save a search index. History and shelf previews are read on demand. PDF bytes are transferred locally over anonymous pipes to the viewer’s PDF reader. The existing history and position preferences also apply to PDF files.
+
+## Local diagnostics in 0.37
+
+On an unhandled managed exception that terminates the viewer, NASVIew attempts to replace last-failure.txt in the profile folder with the app version and HRESULT. No stack trace, file path or exception message is stored. Private mode skips this record and hides earlier failures. Clear saved data removes the file. F1 shows the app version, Windows build, architecture, language and installation mode. Copying puts the displayed text on the system clipboard. Opening GitHub launches the browser without attaching diagnostics.

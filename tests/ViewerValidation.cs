@@ -51,6 +51,20 @@ set("recordHistory",true);set("adaptive",false);
 
 
 Action<bool,string> assert=(ok,n)=>{if(!ok)throw new Exception(n);Console.WriteLine("PASS "+n);};
+Func<string> diagnostic=()=> (string)typeof(Viewer).GetMethod("DiagnosticText",f).Invoke(v,null);
+string failure=dir+"/last-failure.txt";
+Action fault=()=>call("RecordFailure",new object[]{new System.IO.IOException("PRIVATE_PATH secret.jpg")});
+assert(!diagnostic().Contains("Last failure")&&!System.IO.File.Exists(failure),"no report created on read");
+set("privateMode",true);fault();
+assert(!System.IO.File.Exists(failure),"private mode no crash record");
+set("privateMode",false);fault();fault();
+assert(System.IO.File.ReadAllLines(failure).Length==1&&diagnostic().Contains("Last failure")&&!diagnostic().Contains("secret")&&!diagnostic().Contains(dir),"one redacted record");
+set("privateMode",true);assert(!diagnostic().Contains("Last failure"),"private mode hides earlier failure");
+set("privateMode",false);
+foreach(string invalid in new[]{"secret.jpg","0.37.0 0x80004005\nPRIVATE_PATH",new string('9',70000)}){
+ System.IO.File.WriteAllText(failure,invalid);
+ assert(!diagnostic().Contains("Last failure"),"reject untrusted report");
+}
 assert(get("tray")==null,"lazy thumbnail tray");
 call("EnsureTray",null);
 var tray=get("tray");call("EnsureTray",null);
@@ -105,8 +119,37 @@ foreach(var ex in new Exception[]{new System.IO.FileNotFoundException(),new Syst
  if(string.IsNullOrEmpty((string)typeof(Viewer).GetMethod("ReadFailure",fs).Invoke(null,new object[]{ex})))throw new Exception("error message");
 }
 assert(true,"5 error paths");
+call("ClearData",null);fault();
+assert(!System.IO.File.Exists(failure)&&System.IO.File.Exists(tooLarge),"clear removes diagnostics only with owned data");
 if(paths.Length==0&&Environment.GetEnvironmentVariable("SHOW24")=="1"){
  v.Show();v.UpdateLayout();
+ System.Windows.EventManager.RegisterClassHandler(typeof(System.Windows.Window),System.Windows.FrameworkElement.LoadedEvent,
+  new System.Windows.RoutedEventHandler((s,e)=>{var w=(System.Windows.Window)s;w.Opacity=0;w.ShowInTaskbar=false;}));
+ foreach(int language in new[]{1,2}){
+  setLanguage.Invoke(null,new object[]{language});
+  bool verified=false;
+  v.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle,new Action(()=>{
+   var about=v.OwnedWindows[0];
+   var menu=(StackPanel)((ScrollViewer)about.Content).Content;
+   foreach(var child in menu.Children){
+    var button=child as Button;
+    if(button==null||!button.Content.ToString().Contains(language==1?"診断情報":"Diagnostics"))continue;
+    v.Dispatcher.BeginInvoke(DispatcherPriority.ApplicationIdle,new Action(()=>{
+     var dialog=about.OwnedWindows[0];
+     var panel=(StackPanel)((ScrollViewer)dialog.Content).Content;
+     var box=(TextBox)panel.Children[1];
+     verified=box.IsReadOnly&&box.Text==diagnostic()&&box.Text.Contains(language==1?"/ ja":"/ en")
+      &&((Button)panel.Children[2]).Content.ToString().Contains(language==1?"コピー":"Copy");
+     dialog.Close();
+    }));
+    button.RaiseEvent(new System.Windows.RoutedEventArgs(Button.ClickEvent));
+    break;
+   }
+   about.Close();
+  }));
+  call("About",null);
+  assert(verified,"F1 diagnostics language "+language);
+ }
  var rect=v.RestoreBounds;call("Full",null);v.UpdateLayout();
  assert((bool)get("full")&&v.WindowStyle==System.Windows.WindowStyle.None,"full");
  call("Full",null);v.UpdateLayout();

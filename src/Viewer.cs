@@ -14,7 +14,7 @@ using System.Windows.Media.Imaging;
 using Microsoft.Win32;
 [assembly:System.Reflection.AssemblyTitle("NASVIew")]
 [assembly:System.Reflection.AssemblyProduct("NASVIew")]
-[assembly:System.Reflection.AssemblyVersion("0.36.2.0")]
+[assembly:System.Reflection.AssemblyVersion("0.37.0.0")]
 
 public partial class Viewer:Window {
  [STAThread] public static void Main(string[] args){
@@ -40,6 +40,9 @@ public partial class Viewer:Window {
   // Construct the visual tree only if no existing instance accepted the request.
   v.BuildWindow();
   if(startPrivate)v.TogglePrivate();
+  AppDomain.CurrentDomain.UnhandledException+=(sender,error)=>{
+   if(error.IsTerminating)v.RecordFailure(error.ExceptionObject as Exception);
+  };
   // Startup runs on the UI dispatcher. Queue the normal scan and decode before
   // Show, so initial layout overlaps I/O. Consent callbacks run on this same
   // dispatcher after Show returns. No speculative access before forwarding.

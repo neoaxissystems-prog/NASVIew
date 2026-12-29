@@ -2,6 +2,12 @@
 
 Release history
 
+## 0.37.0 (unreleased)
+
+F1 に診断情報と報告窓口を追加。通常モードで直近の異常終了コードをローカルに保持。セットアップの回帰試験を追加。
+
+F1 now offers local diagnostics and a feedback link. Standard mode retains the latest managed failure code. Added installer regression tests.
+
 ## [0.36.2](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.2)
 
 通常リリースに移行し、本体とセットアップのバージョン表示を統一しました。引き続き未署名です。
