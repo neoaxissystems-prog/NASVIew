@@ -6,16 +6,16 @@
 
 ## 1. Download and verify
 
-Choose the installer (EXE) or portable package (ZIP) on the [release page](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1.icon.1). Open PowerShell in the download folder and run the matching line.
+Choose the installer (EXE) or portable package (ZIP) on the [release page](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1). Open PowerShell in the download folder and run the matching line.
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0370-beta1-icon1-Setup-x64.exe
-Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0370-beta1-icon1-Portable-x64.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0370-beta1-Setup-x64.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0370-beta1-Portable-x64.zip
 ~~~
 
 Compare all 64 hash characters with the matching filename on the release page. Stop on a mismatch or threat detection. A matching digest does not establish publisher identity or safety.
 
-- Installer: run NASVIew-0370-beta1-icon1-Setup-x64.exe. Registering file types does not change Windows defaults.
+- Installer: run NASVIew-0370-beta1-Setup-x64.exe. Registering file types does not change Windows defaults.
 - Portable: extract to a writable location, keep NASVIew.portable next to NASVIew.exe and launch the viewer.
 
 ## 2. Browse a trip folder

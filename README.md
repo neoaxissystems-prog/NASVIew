@@ -1,8 +1,8 @@
-<h1 align="center"><img src="docs/icon.png" width="48" height="48" alt=""> NASVIew</h1>
+<h1 align="center"><img src="docs/icon.png" width="42" alt=""> NASVIew</h1>
 
 <p align="center">写真も、漫画も、PDFも。フォルダーや書庫からすぐに閲覧。</p>
 
-[**0.37.0 Open Beta 1 · 新アイコン版**](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1.icon.1) ![Windows x64](https://img.shields.io/badge/Windows-x64-2368af) [![Downloads](https://img.shields.io/github/downloads/neoaxissystems-prog/NASVIew/total)](https://github.com/neoaxissystems-prog/NASVIew/releases) [![GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-6741a5)](LICENSE)
+[**0.37.0 Open Beta 1**](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1) ![Windows x64](https://img.shields.io/badge/Windows-x64-2368af) [![Downloads](https://img.shields.io/github/downloads/neoaxissystems-prog/NASVIew/total)](https://github.com/neoaxissystems-prog/NASVIew/releases) [![GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-6741a5)](LICENSE)
 
 **[English](README.en.md)**
 
@@ -12,12 +12,12 @@
 
 Windows x64 · .NET Framework 4.8 · 日本語・英語
 
-> **このバージョンは未署名です。** Windows が警告を表示したり起動を止めたりする場合があります。実行・展開前に[公開ページ](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1.icon.1)の SHA-256 と照合してください。保護機能は無効にしないでください。
+> **このバージョンは未署名です。** Windows が警告を表示したり起動を止めたりする場合があります。実行・展開前に[公開ページ](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1)の SHA-256 と照合してください。保護機能は無効にしないでください。
 
 | 種類 | 使い方 |
 | --- | --- |
-| [通常版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.37.0-beta.1.icon.1/NASVIew-0370-beta1-icon1-Setup-x64.exe) | NASVIew-0370-beta1-icon1-Setup-x64.exe を実行。更新時は先に本体を終了します。 |
-| [ポータブル版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.37.0-beta.1.icon.1/NASVIew-0370-beta1-icon1-Portable-x64.zip) | 書き込み可能な場所に展開し、 NASVIew.portable を残し、NASVIew.exe を実行。 |
+| [通常版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.37.0-beta.1/NASVIew-0370-beta1-Setup-x64.exe) | NASVIew-0370-beta1-Setup-x64.exe を実行。更新時は先に本体を終了します。 |
+| [ポータブル版](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.37.0-beta.1/NASVIew-0370-beta1-Portable-x64.zip) | 書き込み可能な場所に展開し、 NASVIew.portable を残し、NASVIew.exe を実行。 |
 
 <p align="center"><a href="docs/browse-ja.gif"><img src="docs/browse-ja.gif" width="640" alt="下部のサムネイルで先頭を選び、6枚の写真を順番に表示"></a></p>
 
