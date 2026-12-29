@@ -2,7 +2,7 @@
 
 <p align="center">Browse photos, comics and PDFs directly from folders and archives.</p>
 
-[![Release](https://img.shields.io/badge/Release-0.36.2-7535ca)](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.2) ![Windows x64](https://img.shields.io/badge/Windows-x64-2368af) [![Downloads](https://img.shields.io/github/downloads/neoaxissystems-prog/NASVIew/total)](https://github.com/neoaxissystems-prog/NASVIew/releases) [![GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-6741a5)](LICENSE)
+[**0.37.0 Open Beta 1**](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1) ![Windows x64](https://img.shields.io/badge/Windows-x64-2368af) [![Downloads](https://img.shields.io/github/downloads/neoaxissystems-prog/NASVIew/total)](https://github.com/neoaxissystems-prog/NASVIew/releases) [![GPL v3](https://img.shields.io/badge/license-GPL--3.0--only-6741a5)](LICENSE)
 
 **[日本語](README.md)**
 
@@ -12,12 +12,12 @@
 
 Windows x64 · .NET Framework 4.8 · English and Japanese
 
-> **Unsigned release.** Windows may warn or block execution. Before extracting, compare the ZIP’s SHA-256 with the [release notes](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.2). Keep Windows protections enabled.
+> **Unsigned release.** Windows may warn or block execution. Before running or extracting, compare the file’s SHA-256 with the [release notes](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1). Keep Windows protections enabled.
 
-| Package | After extracting the ZIP |
+| Package | Instructions |
 | --- | --- |
-| [Installer](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.2/NASVIew-0.36.2-x64.zip) | Close the viewer and run NASVIew-Setup.exe. |
-| [Portable](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.36.2/NASVIew-0.36.2-portable.zip) | Use a writable folder. Keep NASVIew.portable beside NASVIew.exe and run the EXE. |
+| [Installer](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.37.0-beta.1/NASVIew-0370-beta1-Setup-x64.exe) | Close the viewer and run NASVIew-0370-beta1-Setup-x64.exe. |
+| [Portable](https://github.com/neoaxissystems-prog/NASVIew/releases/download/v0.37.0-beta.1/NASVIew-0370-beta1-Portable-x64.zip) | Extract to a writable folder. Keep NASVIew.portable beside NASVIew.exe and run the EXE. |
 
 <p align="center"><a href="docs/browse-en.gif"><img src="docs/browse-en.gif" width="640" alt="Select the first thumbnail and step through six photos"></a></p>
 

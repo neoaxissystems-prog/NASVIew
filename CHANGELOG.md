@@ -2,7 +2,7 @@
 
 Release history
 
-## 0.37.0 (unreleased)
+## 0.37.0 Open Beta 1 (unreleased)
 
 F1 に診断情報と報告窓口を追加。通常モードで直近の異常終了コードをローカルに保持。セットアップの回帰試験を追加。
 

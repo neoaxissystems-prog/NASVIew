@@ -74,7 +74,7 @@ sealed class Setup:Form {
   app=deployment;installed=app.Present;uninstallOnly=uninstall;
   SuspendLayout();
   Font=new Font(Lang.English?"Segoe UI":"Yu Gothic UI",10);AutoScaleDimensions=new SizeF(96,96);AutoScaleMode=AutoScaleMode.Dpi;
-  Text="NASVIew "+Deployment.Release+"  "+T("セットアップ","Setup");
+  Text="NASVIew "+Deployment.Release+" "+Edition.Label+"  "+T("セットアップ","Setup");
   Icon=Icon.ExtractAssociatedIcon(Assembly.GetExecutingAssembly().Location);
   ClientSize=new Size(604,516);FormBorderStyle=FormBorderStyle.FixedDialog;
   StartPosition=FormStartPosition.CenterScreen;MaximizeBox=false;MinimizeBox=false;
@@ -83,7 +83,7 @@ sealed class Setup:Form {
   top.Controls.Add(new Panel{Bounds=new Rectangle(0,97,604,3),BackColor=Accent});
   var icon=new PictureBox{Bounds=new Rectangle(27,25,48,48),Image=HeaderIcon(),SizeMode=PictureBoxSizeMode.Zoom};top.Controls.Add(icon);
   heading=TextAt(top,"NASVIew",93,13,480,43,21,true,Color.White);
-  sub=TextAt(top,"v"+Deployment.Release+"    ·    Windows x64    ·    Neo Axis Systems",95,55,485,27,10,false,Color.FromArgb(213,192,255));
+  sub=TextAt(top,"v"+Deployment.Release+" "+Edition.Label+"    ·    Windows x64    ·    Neo Axis Systems",95,55,485,27,10,false,Color.FromArgb(213,192,255));
   body=new Panel{Bounds=new Rectangle(0,100,604,330),BackColor=Color.White};Controls.Add(body);
   string prior=app.Installed;
   TextAt(body,uninstall?T("アンインストール","Uninstall NASVIew"):installed?T("更新・修復","Update or repair")+(prior==null?"":"     "+prior+"  →  "+Deployment.Release):T("このユーザーにインストール","Install for your account"),27,12,552,38,14,true,Ink);
@@ -140,7 +140,7 @@ sealed class Setup:Form {
    try{app.NotifyShell();}catch{clean=false;}
    body.Controls.Clear();
    heading.Text="NASVIew";
-   sub.Text=T("完了","Completed");
+   sub.Text=Edition.Label+"    ·    "+T("完了","Completed");
    TextAt(body,deleting?T("アンインストールしました","Uninstalled"):installed?T("更新・修復が完了しました","Update / repair complete"):T("インストールが完了しました","Installation complete"),28,26,546,55,16,true,Ink);
    TextAt(body,deleting?T("設定・履歴・お気に入りは保持されています。","Settings, history and Favorites have been kept."):app.Target,30,87,540,66,10,false,Ink);
    if(!clean)TextAt(body,T("一時ファイルの削除または Windows への反映が完了していません。","Temporary file cleanup or Windows notification was incomplete."),30,157,540,58,10,false,Color.DarkRed);

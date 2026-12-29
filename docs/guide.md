@@ -6,16 +6,16 @@
 
 ## 1. ダウンロードして確認する
 
-[配布ページ](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.36.2)で x64.zip または portable.zip を選びます。ZIP のあるフォルダーで PowerShell を開き、次のうち該当する行を実行します。
+[配布ページ](https://github.com/neoaxissystems-prog/NASVIew/releases/tag/v0.37.0-beta.1)で インストーラー（EXE）またはポータブル版（ZIP） を選びます。ダウンロードしたファイルのあるフォルダーで PowerShell を開き、次のうち該当する行を実行します。
 
 ~~~powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.2-x64.zip
-Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0.36.2-portable.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0370-beta1-Setup-x64.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\NASVIew-0370-beta1-Portable-x64.zip
 ~~~
 
 Hash の64桁を配布ページの同じファイル名の値と照合します。不一致や脅威検出時は実行しないでください。一致しても発行元や安全性を保証するものではありません。
 
-- 通常版は「すべて展開」後、NASVIew-Setup.exe を実行します。関連付け候補を登録しても既定のアプリは自動変更されません。
+- 通常版は NASVIew-0370-beta1-Setup-x64.exe を実行します。関連付け候補を登録しても既定のアプリは自動変更されません。
 - ポータブル版は書き込み可能な場所に展開し、NASVIew.portable と NASVIew.exe を同じ場所に置いて本体を起動します。
 
 ## 2. 旅行写真をまとめて見る

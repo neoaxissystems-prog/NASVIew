@@ -7,7 +7,7 @@ try {
  if(([xml](Get-Content src/Viewer.manifest -Raw)).assembly.assemblyIdentity.version -ne $build.ToString()){throw 'Manifest version mismatch'}
  foreach($name in 'NASVIew','NASVIew-Setup'){
   $info=[Diagnostics.FileVersionInfo]::GetVersionInfo("$PWD\$name.exe")
-  if($info.ProductVersion -ne $version -or $info.FileVersion -ne $build.ToString()){throw "$name version mismatch"}
+  if($info.ProductVersion -ne "$version Open Beta 1" -or $info.FileVersion -ne $build.ToString()){throw "$name version mismatch"}
  }
  foreach($language in 'ja','en'){
   $suffix=if($language -eq 'ja'){'.md'}else{'.en.md'}

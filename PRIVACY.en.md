@@ -4,7 +4,7 @@
 
 The product name is now NASVIew. Upgrades reuse the existing installation directory. Settings, history and Favorites remain in %LOCALAPPDATA%\NagiView for compatibility. Portable mode still recognizes NagiViewData and the earlier NagiView.portable marker.
 
-Applies to NASVIew 0.37.0 for Windows.
+Applies to NASVIew 0.37.0 Open Beta 1 for Windows.
 
 ## Images and network activity
 

@@ -1,4 +1,4 @@
-# NASVIew 0.37.0 の確認手順
+# NASVIew 0.37.0 Open Beta 1 の確認手順
 [English](beta.en.md)
 
 未署名のテスト版です。Windows の保護機能は有効のままにしてください。ほかの NASVIew を終了し、新しいフォルダーでポータブル版を展開します。NASVIew.portable を残したまま NASVIew.exe を起動し、個人情報を含まない画像のコピーで試してください。

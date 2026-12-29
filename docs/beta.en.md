@@ -1,4 +1,4 @@
-# Testing NASVIew 0.37.0
+# Testing NASVIew 0.37.0 Open Beta 1
 [日本語](beta.md)
 
 This is an unsigned test build. Keep Windows protections enabled. Use a fresh portable folder and copies of non-sensitive files. Run NASVIew.exe with NASVIew.portable beside it. Close other instances first.
